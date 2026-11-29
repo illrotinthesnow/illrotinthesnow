@@ -1,23 +1,29 @@
+ <div align="center">
+<img src="https://file.garden/Z3wkAgI9XxDVyD_q/Untitled88_20261130010449.png">
+</div>
+
 <div align="center"> 
-<img src="https://readme-typing-svg.demolab.com/?lines=i+keep+showing+you+doors,+but+you+can't+open+them+up.+&font=Playfair+Display&center=true&width=530&height=50&color=f8e9d7&duration=3000&pause=1300">
+<img src="https://readme-typing-svg.demolab.com/?lines=you+love+enough+and+you+love+to+death.&font=Playfair+Display&center=true&width=530&height=50&color=e9fc6e&duration=3000&pause=1300">
 </div>
- 
-<p align="center"><img width="770" height="450" alt="image" src="https://file.garden/aq_Wvw8cibtOL7Ps/memem.png" />
 
-<p align="center">$\color{#ba766f}{\textsf{ iwec + iayor　♡　semi verbal　♡　mostly offtab w2i    }}$
-<p align="center">$\color{#f8e9d7}{\textsf{ 　　basic dni　　﹕　　open 2 chat!　　﹕　　free 2 friend　　  }}$
-<p align="center">$\color{#ba766f}{\textsf{ ♡ }}$
-
-  <div align="center">
-
-[straw](https://illrotinthesnow.straw.page) 　[artworks](https://delusionaldescension.straw.page/home) 　ata soon
-
-</div>
-<p align="center"><img width="750" height="30" alt="image" src="https://file.garden/aq_Wvw8cibtOL7Ps/div.png" />
-<p align="center">$\color{#ba766f}{\textsf{ special mentions　　(*´▽`*) }}$
-
-  <div align="center">
+<p align="center">
+  <img src="https://file.garden/Z3wkAgI9XxDVyD_q/Untitled89_20261130034717.png" alt="Project Logo" width="90" /> 
+    <img src="https://file.garden/Z3wkAgI9XxDVyD_q/Untitled89_20261130034900.png" alt="Project Logo" width="90" />
+  <img src="https://file.garden/Z3wkAgI9XxDVyD_q/Untitled89_20261130034606.png" alt="Project Logo" width="90" />
   
-[@sleepytimey](https://github.com/sleepytimey)　　[@WhispyVibez](https://github.com/WhispyVibez)　　[@VilLeynn](https://github.com/VilLeynn)　　[@cometcarnage](https://github.com/cometcarnage)　　[@SUBSP4CE](https://github.com/SUBSP4CE)　　[@honchosoffice](https://github.com/honchosoffice)　　[@wwindowsxp](https://github.com/wwindowsxp)
+ <img align="left" src="https://file.garden/Z3wkAgI9XxDVyD_q/Untitled89_20261130040824.png" alt="Description" width="400">
+<p align="center">
+      <img src="https://file.garden/Z3wkAgI9XxDVyD_q/sproutseedly-blinkblink" alt="sprout" width="300" />
+    
+<p align="center">$\color{#FF5165}{\textsf{ur sprout seedly irl ! ♡ (๑>◡<๑)}}$
+  <p align="center">$\color{#e9fc6e}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
+    <p align="center">$\color{#EBFF84}{\textsf{didsys　　autistic　　pan lithro　　filipino}}$
+      <p align="center">$\color{#FEFFCA}{\textsf{c+h enc　|　mostly offtb w2i　|　iwec}}$
+  <p align="center">$\color{#FEFFCA}{\textsf{ALL LINKS WIP!}}$
+<br clear="left"/>
+
+ <div align="center">
+<img src="https://file.garden/Z3wkAgI9XxDVyD_q/DIV.png">
 </div>
-<p align="center">$\color{#f8e9d7}{\textsf{ +　 my other oomfs :-) }}$
+
+<p align="center">$\color{#FF5165}{\textsf{GUYS STOP I SWEAR IM NOT PROCASTINATING MY LINKS!!!!!!!}}$
