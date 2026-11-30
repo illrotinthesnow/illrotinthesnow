@@ -19,11 +19,25 @@
   <p align="center">$\color{#e9fc6e}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
     <p align="center">$\color{#EBFF84}{\textsf{didsys　　autistic　　pan lithro　　filipino}}$
       <p align="center">$\color{#FEFFCA}{\textsf{c+h enc　|　mostly offtb w2i　|　iwec}}$
-  <p align="center">$\color{#FEFFCA}{\textsf{ALL LINKS WIP!}}$
+        
+  <div align="center">
+
+[ata](https://illrotinthesnow.atabook.org)　　straw + prns wip
+</div>
+
 <br clear="left"/>
 
  <div align="center">
 <img src="https://file.garden/Z3wkAgI9XxDVyD_q/DIV.png">
 </div>
 
-<p align="center">$\color{#FF5165}{\textsf{GUYS STOP I SWEAR IM NOT PROCASTINATING MY LINKS!!!!!!!}}$
+<p align="center">$\color{#FF5165}{\textsf{my awards ! thank u <3}}$
+<div align="center">
+  
+<details>
+    
+<summary>♡</summary>
+[@pt-hall-of-media](https://github.com/pt-hall-of-media)　pt's mart & wanted nullscape<br>
+[@pt-walk-of-fame](https://github.com/pt-walk-of-fame)　pt's mart nullscape<br>
+
+<div></div>
