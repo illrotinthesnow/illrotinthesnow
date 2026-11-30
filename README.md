@@ -36,8 +36,8 @@
   
 <details>
     
-<summary>♡</summary>
-[@pt-hall-of-media](https://github.com/pt-hall-of-media)　pt's mart & wanted nullscape<br>
-[@pt-walk-of-fame](https://github.com/pt-walk-of-fame)　pt's mart nullscape<br>
+<summary>$\color{#e9fc6e}{\textsf{♡}}$</summary>
+$\color{#FEFFCA}{\textsf{Ponytown's Hall of Media's　Mart and Wanted Nullscape}}$<br>
+$\color{#FEFFCA}{\textsf{Ponytown's Walk of Fame's　Mart Nullscape}}$<br>
 
 <div></div>
