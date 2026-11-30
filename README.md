@@ -19,6 +19,7 @@
   <p align="center">$\color{#e9fc6e}{\textsf{︵︵︵ ๑ ♡ ๑ ︵︵︵}}$
     <p align="center">$\color{#EBFF84}{\textsf{didsys　　autistic　　pan lithro　　filipino}}$
       <p align="center">$\color{#FEFFCA}{\textsf{c+h enc　|　mostly offtb w2i　|　iwec}}$
+  <p align="center">$\color{#FF5165}{\textsf{this usr luvs soulberry a normal amount}}$
         
   <div align="center">
 
